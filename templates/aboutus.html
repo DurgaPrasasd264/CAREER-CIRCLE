@@ -1,0 +1,221 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="keywords" content="Online Job Portal, Job Search, Recruitment, Employment, Careers, Hiring">
+    <meta name="description" content="Online job portal connecting job seekers with employers using advanced matching techniques. Find your next job or the perfect candidate here.">
+    <meta name='copyright' content=''>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <!-- Title -->
+    <title>Career Circle - Find Your Dream Job or Perfect Candidate</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- Nice Select CSS -->
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+    <!-- icofont CSS -->
+    <link rel="stylesheet" href="assets/css/icofont.css">
+    <!-- Slicknav -->
+    <link rel="stylesheet" href="assets/css/slicknav.min.css">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="assets/css/owl-carousel.css">
+    <!-- Datepicker CSS -->
+    <link rel="stylesheet" href="assets/css/datepicker.css">
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <!-- Magnific Popup CSS -->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    
+    <!-- Medipro CSS -->
+    <link rel="stylesheet" href="assets/css/normalize.css">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <style>
+      .header_top .contact_link-container h1 {
+          font-weight: bold;
+          text-align: center;
+      }
+      .navbar-nav .nav-link {
+          font-weight: bold;
+          transition: color 0.3s, text-shadow 0.3s;
+          
+      }
+
+      .navbar-nav .nav-item a:hover{
+        animation: blink-animation 1s steps(5, start) infinite;
+        -webkit-animation: blink-animation 1s steps(5, start) infinite;
+      }
+
+      @keyframes blink-animation {
+        to {
+          visibility: hidden;
+        }
+      }
+      @-webkit-keyframes blink-animation {
+        to {
+          visibility: hidden;
+        }
+      }
+
+
+  </style>
+</head>
+<body>
+    
+    <!-- Header Area -->
+    <header class="header_section">
+        <div class="header_top">
+            <div class="container-fluid">
+                <div class="contact_link-container">
+                    <a  class="contact_link1">
+                        <h1>Career Circle</h1>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="header_bottom" id="header_bottom">
+            <div class="container-fluid">
+                <nav class="navbar navbar-expand-lg custom_nav-container">
+                    <a class="navbar-brand">
+                        <span>
+                            <h1>Your Career Connection</h1>
+                        </span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse ml-auto" id="navbarSupportedContent">
+                        <ul class="navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="/">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="adminLoginForm">Admin</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="employers">Employers</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="UserRegister">UserRegister</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="UserLogin">UserLogin</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="aboutus">About Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- End Header Area -->
+        <!-- Start Why choose -->
+        <section class="why-choose section margin-top" id="why-choose section" >
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="section-title">
+                            <h2>Our Advanced Services for Job Search and Recruitment</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6 col-12">
+                        <!-- Start Choose Left -->
+                        <div class="choose-left">
+                            <h3>About Our Job Portal</h3>
+                            <p>Our Online Job Portal is designed to help job seekers and employers connect seamlessly, using advanced matching and data-driven recruitment processes. </p>
+                        </div>
+                        <!-- End Choose Left -->
+                    </div>
+                    <div class="col-lg-6 col-12">
+                        <!-- Start Choose Right -->
+                        <div class="choose-right">
+                            <h3>Our Technology</h3>
+                            <p>We use state-of-the-art algorithms and user-friendly interfaces to make job searching and recruitment efficient and effective, helping professionals and companies achieve their goals.</p>
+                        </div>
+                        <!-- End Choose Right -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End Why choose -->
+    </section>
+    <div>
+        <h2 style="align-items: center">Support Us</h2>
+        <br>    
+    <form action="#" method="post" style="background: transparent;">
+        {% csrf_token %}
+        
+        <div class="form-group row">
+            <label for="name" class="col-sm-2 col-form-label" style="font-weight: bold; color: black;">Full Name</label>
+            <div class="col-sm-10">
+                <input type="text" class="form-control" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+        </div>
+    
+        <div class="form-group row">
+            <label for="email" class="col-sm-2 col-form-label" style="font-weight: bold; color: black;">Email</label>
+            <div class="col-sm-10">
+                <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+        </div>
+    
+        <div class="form-group row">
+            <label for="subject" class="col-sm-2 col-form-label" style="font-weight: bold; color: black;">Subject</label>
+            <div class="col-sm-10">
+                <input type="text" class="form-control" id="subject" name="subject" placeholder="Enter the issue subject" required>
+            </div>
+        </div>
+    
+        <div class="form-group row">
+            <label for="message" class="col-sm-2 col-form-label" style="font-weight: bold; color: black;">Message</label>
+            <div class="col-sm-10">
+                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Describe your issue" required></textarea>
+            </div>
+        </div>
+    
+        <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+    </form>
+</div>
+    <br>
+    <!-- Footer Area -->
+    <footer class="footer_area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <p>© 2024  | All Rights Reserved by MSL Corporations</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--/ End Footer Area -->
+
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="assets/js/jquery-3.3.1.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/owl.carousel.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/slicknav.min.js"></script>
+    <script src="assets/js/datepicker.js"></script>
+    <script src="assets/js/magnific-popup.js"></script>
+    <script src="assets/js/custom.js"></script>
+</body>
+</html>
